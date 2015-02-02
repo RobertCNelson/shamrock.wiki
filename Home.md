@@ -2,7 +2,7 @@ Debian Jessie:
 ```
 sudo apt-get update
 sudo apt-get install check cmake llvm-3.5 clang-3.5 libboost-dev \
-libclang-dev mesa-common-dev
+libclang-dev mesa-common-dev libsqlite3-dev
 ```
 
 ```
